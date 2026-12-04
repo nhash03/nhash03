@@ -1,4 +1,3 @@
-- 👋 Hi, I’m @nhash03
 - 💞️ I’m looking to collaborate on anything that helps me learn new things
 - 📫 How to reach me : stellarranger3@gmail.com
 - I'm an IMES scholar @ UBC 
